@@ -1,5 +1,6 @@
 Table of contents:
 
-🔗 How to use rspamadm
-🔗 Multimaps
-🔗 Descrption of the Multimaps with Rules
+🔗 [Multimaps](multimaps)<br>
+🔗 [Description of the Multimaps and the Rules](description-of-the-multimaps-and-rules)<br>
+🔗 [How to use rspamadm](how-to-use-rspamadm)
+
