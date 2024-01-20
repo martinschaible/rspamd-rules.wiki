@@ -1,38 +1,68 @@
 As i did it in *Declude* i created maps related to different categories mostly for two languages:
 
 ### Base:
-* \_base_bad\_attachment_*lang*
-* \_base_bad\_file_*lang*
-* \_base_bad\_sender_*lang*
-* \_base_bad\_tld
-* \_base_bad\_url_shortener
-* \_base_bad\_url_wordpress
-* \_base_bad\_url
-* \_base_image_only_link
-* \_base_ip_as_host
-* \_base_markup
-* \_base_markup_image_map
+* \_base\_bad\_attachment\_*lang*
+* \_base\_bad\_charset
+* \_base\_bad\_country
+* \_base\_bad\_domain
+* \_base\_bad\_file\_*lang*
+* \_base\_bad\_image
+* \_base\_bad\_image\_map
+* \_base\_bad\_image\_only\_link
+* \_bas\e_bad\_markup
+* \_base\_bad\_sender\_address
+* \_base\_bad\_sender\_name\_*lang*
+* \_base\_bad\_tld
+* \_base\_bad\_url\_path
+* \_base\_bad\_url\_path\_wordpress
+* \_base\_bad\_url\_shortener
+* \_base\_ip_as\_host
+* \_base\_no\_ssl
 
 ### Base Phrases:
-* \_base_phrases_greeting_*lang*
-* \_base_phrases_h_*lang*
-* \_base_phrases_m_*lang*
-* \_base_phrases_l_*lang*
-* \_base_phrases_subject_*lang*
-* \_base_phrases_unsub_*lang*
+* \_base_phrases\_greeting\_*lang*
+* \_base_phrases\_h\_*lang*
+* \_base_phrases\_m\_*lang*
+* \_base_phrases\_l\_*lang*
+* \_base_phrases\_subject\_*lang*
+* \_base_phrases\_unsub\_*lang*
 
-### Domains:
-* \_domain_bitly
-* \_domain_google
-* \_domain_tinyurl
+### Domains country related:
+* \_domain\_ch
+* \_domain\_de
+* \_domain\_fr
+* \_domain\_us
+* \_domain\_misc
+
+### Domains specific:
+* \_domain\_fbcdn
+* \_domain\_google
+* \_domain<_twitter
+
+### Domains conditional:
+* \_domain\_trigger
+* \_domain\_trigger\_domain
+* \_domain\_trigger\_keyword_*lang*
 
 ### Advertising:
-* \_ad_agency\_*lang*
-* \_ad_country\_*lang*
+* \_ad_agency\_at
+* \_ad_agency\_ch
+* \_ad_agency\_de
+* \_ad_agency\_es
+* \_ad_agency\_fr
+* \_ad_agency\_gb
+* \_ad_agency\_us
+* \_ad_agency\_misc
+
+* \_ad_country\_ch
+* \_ad_country\_cn
+* \_ad_country\_de
+* \_ad_country\_fr
+* \_ad_country\_us
 
 ### Adult:
-* \_adult_subject_*lang*
-* \_adult_s*lang*
+* \_adult\_subject\_*lang*
+* \_adult\_*lang*
 
 ### Finance:
 * \_finance_subject_*lang*
@@ -84,4 +114,4 @@ As i did it in *Declude* i created maps related to different categories mostly f
 * \_experimental_c_rawtext
 * \_experimental_c_text
 
-I will add a description and details about the files in the next few days.
+I will add a description and details about the files soon.
