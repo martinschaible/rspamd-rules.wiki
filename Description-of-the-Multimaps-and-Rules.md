@@ -1,17 +1,20 @@
 As i did it in *Declude* i created maps related to different categories mostly for two languages:
 
 ### Base:
-* \_base\_bad\_attachment\_*lang*
+* \_base\_bad\_attachment\_de
+* \_base\_bad\_attachment\_en
 * \_base\_bad\_charset
 * \_base\_bad\_country
 * \_base\_bad\_domain
-* \_base\_bad\_file\_*lang*
+* \_base\_bad\_file\_de
+* \_base\_bad\_file\_en
 * \_base\_bad\_image
 * \_base\_bad\_image\_map
 * \_base\_bad\_image\_only\_link
 * \_bas\e_bad\_markup
 * \_base\_bad\_sender\_address
-* \_base\_bad\_sender\_name\_*lang*
+* \_base\_bad\_sender\_name\_de
+* \_base\_bad\_sender\_name\_en
 * \_base\_bad\_tld
 * \_base\_bad\_url\_path
 * \_base\_bad\_url\_path\_wordpress
@@ -20,12 +23,18 @@ As i did it in *Declude* i created maps related to different categories mostly f
 * \_base\_no\_ssl
 
 ### Base Phrases:
-* \_base_phrases\_greeting\_*lang*
-* \_base_phrases\_h\_*lang*
-* \_base_phrases\_m\_*lang*
-* \_base_phrases\_l\_*lang*
-* \_base_phrases\_subject\_*lang*
-* \_base_phrases\_unsub\_*lang*
+* \_base_phrases\_greeting\_de
+* \_base_phrases\_greeting\_en
+* \_base_phrases\_h\_de
+* \_base_phrases\_h\_en
+* \_base_phrases\_m\_de
+* \_base_phrases\_m\_en
+* \_base_phrases\_l\_de
+* \_base_phrases\_l\_en
+* \_base_phrases\_subject\_de
+* \_base_phrases\_subject\_en
+* \_base_phrases\_unsub\_de
+* \_base_phrases\_unsub\_en
 
 ### Domains country related:
 * \_domain\_ch
@@ -37,14 +46,15 @@ As i did it in *Declude* i created maps related to different categories mostly f
 ### Domains specific:
 * \_domain\_fbcdn
 * \_domain\_google
-* \_domain<_twitter
+* \_domain\_twitter
 
 ### Domains conditional:
 * \_domain\_trigger
 * \_domain\_trigger\_domain
-* \_domain\_trigger\_keyword_*lang*
+* \_domain\_trigger\_keyword\_de
+* \_domain\_trigger\_keyword\_en
 
-### Advertising:
+### Advertising country specific, agencies involved:
 * \_ad_agency\_at
 * \_ad_agency\_ch
 * \_ad_agency\_de
@@ -54,6 +64,7 @@ As i did it in *Declude* i created maps related to different categories mostly f
 * \_ad_agency\_us
 * \_ad_agency\_misc
 
+### Advertising country specific:
 * \_ad_country\_ch
 * \_ad_country\_cn
 * \_ad_country\_de
@@ -61,57 +72,95 @@ As i did it in *Declude* i created maps related to different categories mostly f
 * \_ad_country\_us
 
 ### Adult:
-* \_adult\_subject\_*lang*
-* \_adult\_*lang*
+* \_adult\_subject\_de
+* \_adult\_subject\_en
+* \_adult\_de
+* \_adult\_en
 
 ### Finance:
-* \_finance_subject_*lang*
+* \_finance\_subject\_de
+* \_finance\_subject\_en
+* \_finance\_de
+* \_finance\_en
 
 ### Health:
-* \_health_sender_*lang*
-* \_health_subject_*lang*
-* \_health_med_name
-* \_health_men_*lang*
-* \_health_wl_*lang*
-* \_health_*lang*
-* \_finance_*lang*
+* \_health\_sender\_de
+* \_health\_sender\_en
+* \_health\_subject\_de
+* \_health\_subject\_en
+* \_health\_med\_name
+* \_health\_men\_de
+* \_health\_men\_en
+* \_health\_wl\_de
+* \_health\_wl\_en
+* \_health\_de
+* \_health\_en
 
 ### Makemoney:
-* \_makemoney_btc_*lang*
-* \_makemoney_*lang*
+* \_makemoney\_btc\_de
+* \_makemoney\_btc\_en
+* \_makemoney\_de
+* \_makemoney\_en
 
 ### Phishing:
-* \_phishing_sender_*lang*
-* \_phishing_subject_*lang*
-* \_phishing_account_*lang*
-* \_phishing_banking_*lang*
-* \_phishing_parcel_*lang*
-* \_phishing_*lang*
-
-### Winning:
-* \_winning_*lang*
-* \_winning_subject_*lang*
+* \_phishing_sender\_de
+* \_phishing_sender\_en
+* \_phishing_subject\_de
+* \_phishing_subject\_en
+* \_phishing_account\_de
+* \_phishing_account\_en
+* \_phishing_banking\_de
+* \_phishing_banking\_en
+* \_phishing_parcel\_de
+* \_phishing_parcel\_en
+* \_phishing\_de
+* \_phishing\_en
 
 ### Sale:
-* \_sale_sender_*lang*
-* \_sale_subject_*lang*
-* \_sale_*lang*
+* \_sale\_sender\_de
+* \_sale\_sender\_en
+* \_sale\_subject_de
+* \_sale\_subject_en
+* \_sale\_internet_de
+* \_sale\_internet_en
+* \_sale\_h\_de
+* \_sale\_h\_en
+* \_sale\_m\_de
+* \_sale\_m\_en
 
 ### Scam:
-* \_scam_sender_*lang*
-* \_scam_subject_*lang*
-* \_scam_donation_*lang*
-* \_scam_*lang*
+* \_scam\_sender\_de
+* \_scam\_sender\_en
+* \_scam\_subject\_de
+* \_scam\_subject\_en
+* \_scam\_donation\_de
+* \_scam\_donation\_en
+* \_scam\_de
+* \_scam\_en
+
+### Stocks:
+* \_stocks\_subject\_de
+* \_stocks\_subject\_en
+* \_stocks\_de
+* \_stocks\_en
 
 ### Virus:
-* \_virus_subject_*lang*
-* \_virus_*lang*
+* \_virus\_subject\_de
+* \_virus\_subject\_en
+* \_virus\_de
+* \_virus\_en
+
+### Winning:
+* \_winning\_subject\_de
+* \_winning\_subject\_en
+* \_winning\_de
+* \_winning\_en
 
 ### Special categories for experimental rules:
-* \_experimental_c_body
-* \_experimental_c_full
-* \_experimental_c_oneline
-* \_experimental_c_rawtext
-* \_experimental_c_text
+* \_experimental\_c\_body
+* \_experimental\_c\_full
+* \_experimental\_c\_oneline
+* \_experimental\_c\_rawtext
+* \_experimental\_c\_text
 
 I will add a description and details about the files soon.
