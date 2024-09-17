@@ -1,26 +1,32 @@
 As i did it in *Declude* i created maps related to different categories mostly for two languages:
 
 ### Base:
-* \_base\_bad\_attachment\_de
-* \_base\_bad\_attachment\_en
-* \_base\_bad\_charset
-* \_base\_bad\_country
-* \_base\_bad\_domain
-* \_base\_bad\_file\_de
-* \_base\_bad\_file\_en
-* \_base\_bad\_image
-* \_base\_bad\_image\_map
-* \_base\_bad\_image\_only\_link
-* \_bas\e_bad\_markup
-* \_base\_bad\_sender\_address
-* \_base\_bad\_sender\_name\_de
-* \_base\_bad\_sender\_name\_en
-* \_base\_bad\_tld
-* \_base\_bad\_url\_path
-* \_base\_bad\_url\_path\_wordpress
-* \_base\_bad\_url\_shortener
+* \_base\_attachment\_de
+* \_base\_attachment\_en
+* \_base\_charset
+* \_base\_country
+* \_base\_domain
+* \_base\_file\_de
+* \_base\_file\_en
+* \_base\_image
+* \_base\_image\_map
+* \_base\_image\_only\_link
 * \_base\_ip_as\_host
+* \_base\_markup
 * \_base\_no\_ssl
+
+* \_base\_sender\_address
+* \_base\_sender\_name\_badlang\_de
+* \_base\_sender\_name\_badlang\_en
+* \_base\_sender\_name\_sword\_de
+* \_base\_sender\_name\_sword\_en
+* \_base\_sender\_name\_de
+* \_base\_sender\_name\_en
+
+* \_base\_tld
+* \_base\_url\_path
+* \_base\_url\_path\_wordpress
+* \_base\_url\_shortener
 
 ### Base Phrases:
 * \_base_phrases\_greeting\_de
