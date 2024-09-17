@@ -14,7 +14,6 @@ As i did it in *Declude* i created maps related to different categories mostly f
 * \_base\_ip_as\_host
 * \_base\_markup
 * \_base\_no\_ssl
-
 * \_base\_sender\_address
 * \_base\_sender\_name\_badlang\_de
 * \_base\_sender\_name\_badlang\_en
@@ -22,7 +21,6 @@ As i did it in *Declude* i created maps related to different categories mostly f
 * \_base\_sender\_name\_sword\_en
 * \_base\_sender\_name\_de
 * \_base\_sender\_name\_en
-
 * \_base\_tld
 * \_base\_url\_path
 * \_base\_url\_path\_wordpress
